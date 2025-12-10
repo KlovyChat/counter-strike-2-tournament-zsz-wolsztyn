@@ -1,0 +1,17 @@
+name = "counter-strike-2-tournament-zsz-wolsztyn"
+type = "javascript"
+compatibility_date = "2025-12-10"
+
+[build]
+command = "npm run build"
+cwd = "./"
+
+[assets]
+directory = ".next/static"
+
+[env.production]
+routes = [
+  # Use a wildcard so all paths on the domain are routed to the Worker
+  # Fill `zone_id` from your Cloudflare dashboard (zone / site id)
+  { pattern = "cs2zsz.klovy.org/*", zone_id = "" }
+]
